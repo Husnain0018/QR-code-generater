@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  transition: 0.3s;
+}
+
+body.light {
+  background: #f0f0f0;
+  color: #222;
+}
+
+body.dark {
+  background: #0e0e0e;
+  color: #fff;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 8px 14px;
+  border-radius: 50%;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  background: #333;
+  color: #fff;
+}
+
+.wrapper {
+  width: 380px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  color: #000;
+  transition: 0.3s;
+}
+
+body.dark .wrapper {
+  background: #1b1b1b;
+  color: #fff;
+}
+
+.wrapper header {
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.color-picker {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.generate {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #4a57ff;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.qr-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.qr-code img {
+  width: 200px;
+  border: 6px solid #4a57ff;
+  border-radius: 10px;
+  animation: fadeZoom 0.6s ease;
+}
+
+@keyframes fadeZoom {
+  0% { transform: scale(0.3); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.download-btn {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #2ecc71;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.scan-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #ff9800;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.scanner-section {
+  display: none;
+  margin-top: 20px;
+}
+
+#scanner {
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid #4a57ff;
+}
+
+.stop-scan {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #e53935;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Share Buttons */
+.share-buttons {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.share-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.share-whatsapp { background: #25d366; color: #fff; }
+.share-instagram { background: #d6249f; color: #fff; }
+.share-email { background: #3498db; color: #fff; }
+.copy-link { background: #7f8c8d; color: #fff; }
+
+.history {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.history img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  border: 2px solid #aaa;
+}

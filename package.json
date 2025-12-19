@@ -1,0 +1,22 @@
+{
+  "name": "qr-code-genrater-",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx http-server ./www -p 8080",
+    "serve": "npx http-server ./www -p 8080",
+    "cap:copy": "npx cap copy",
+    "cap:sync": "npx cap sync",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4"
+  }
+}

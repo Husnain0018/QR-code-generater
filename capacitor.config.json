@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourname.qrapp",
+  "appName": "QRApp",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

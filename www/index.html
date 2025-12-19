@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced QR Code Generator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+
+    <button class="theme-toggle">🌙</button>
+
+    <div class="wrapper">
+        <header>Advanced QR Code Generator</header>
+
+        <div class="form">
+            <input type="text" placeholder="Enter text or URL" />
+
+            <label>QR Color</label>
+            <input type="color" class="color-picker" value="#000000"/>
+
+            <button class="generate">Generate QR Code</button>
+        </div>
+
+        <div class="qr-section">
+            <div class="qr-code">
+                <img src="" alt="QR Code" />
+            </div>
+            <button class="download-btn">Download PNG</button>
+        </div>
+
+        <button class="scan-btn">Scan QR Code</button>
+
+        <div class="scanner-section">
+            <video id="scanner" autoplay></video>
+            <button class="stop-scan">Stop Scanning</button>
+        </div>
+
+        <h3>Share QR</h3>
+        <div class="share-buttons">
+            <button class="share-whatsapp">WhatsApp</button>
+            <button class="share-instagram">Instagram</button>
+            <button class="share-email">Email</button>
+            <button class="copy-link">Copy Link</button>
+        </div>
+
+        <h3>QR History</h3>
+        <div class="history"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
